@@ -1,0 +1,48 @@
+{
+ "updated": "2026-12-09T10:09:01Z",
+ "checked": "2026-12-09T10:09:01Z",
+ "services": {
+  "web": {
+   "state": "ok",
+   "since": "2026-12-09T10:09:01Z"
+  },
+  "cat": {
+   "state": "ok",
+   "since": "2026-12-09T10:09:01Z"
+  },
+  "apk": {
+   "state": "ok",
+   "since": "2026-12-09T10:09:01Z"
+  },
+  "upd": {
+   "state": "ok",
+   "since": "2026-12-09T10:09:01Z"
+  },
+  "rep": {
+   "state": "ok",
+   "since": "2026-12-09T10:09:01Z"
+  },
+  "sug": {
+   "state": "ok",
+   "since": "2026-12-09T10:09:01Z"
+  },
+  "gh": {
+   "state": "ok",
+   "since": "2026-12-09T10:09:01Z"
+  }
+ },
+ "laliga": {
+  "active": false,
+  "since": null,
+  "isps": []
+ },
+ "days": [
+  {
+   "date": "2026-12-09",
+   "checks": 1,
+   "fail": {},
+   "laliga": 0
+  }
+ ],
+ "incidents": []
+}

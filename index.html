@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estado del servicio · Recompa</title>
+<meta name="description" content="Estado de los servicios de Recompa y avisos de bloqueos de LaLiga en España.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://recompa.app/"><img src="icon.png" alt="">Recompa</a>
+  <nav><a href="https://recompa.app/" data-t="navHome">Inicio</a><a href="https://recompa.app/catalogo/" data-t="navCatalog">Catálogo</a><a class="on" href="./" data-t="navStatus">Estado</a></nav>
+  <button class="lang" id="lang" type="button">EN</button>
+</header>
+
+<main>
+  <h1 data-t="title">Estado del servicio</h1>
+  <p class="sub" data-t="sub">Comprobamos cada 5 minutos que todo funciona. Si algo falla, aquí lo verás primero.</p>
+
+  <section id="summary" class="summary">
+    <div class="big" id="sumIcon"></div>
+    <div><h2 id="sumTitle"></h2><p id="sumText"></p></div>
+  </section>
+  <p class="stale" id="stale"></p>
+
+  <section id="liga" class="ligab">
+    <div class="ball">⚽</div>
+    <div>
+      <h3 data-t="ligaTitle"></h3>
+      <p data-t="ligaText" data-html></p>
+      <div class="isps" id="isps"></div>
+      <ul id="ligaTips"></ul>
+      <small><span data-t="ligaSource"></span> <a href="https://hayahora.futbol" target="_blank" rel="noopener">hayahora.futbol</a><span id="ligaWhen"></span></small>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="head"><span data-t="colService"></span><span data-t="colServer"></span><span data-t="colYou"></span></div>
+    <div id="rows"></div>
+  </section>
+  <div class="legend">
+    <span><i class="dot ok"></i><span data-t="lgOk"></span></span>
+    <span><i class="dot liga"></i><span data-t="lgLiga"></span></span>
+    <span><i class="dot bad"></i><span data-t="lgBad"></span></span>
+  </div>
+  <p class="foot-note" data-t="footNote" data-html></p>
+
+  <h2 class="sec" data-t="last30"></h2>
+  <section class="card" id="history"></section>
+
+  <h2 class="sec" data-t="incidents"></h2>
+  <section class="card"><ul class="events" id="events"></ul></section>
+</main>
+
+<div class="mock" id="mock" hidden>
+  <button data-s="ok">ok</button><button data-s="liga">liga</button><button data-s="down">down</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
