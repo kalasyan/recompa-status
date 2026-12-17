@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T21:57:06Z",
- "checked": "2026-12-16T21:57:06Z",
+ "updated": "2026-12-17T03:57:06Z",
+ "checked": "2026-12-17T03:57:06Z",
  "services": {
   "web": {
    "state": "ok",
@@ -51,7 +51,13 @@
   },
   {
    "date": "2026-12-16",
-   "checks": 62,
+   "checks": 82,
+   "fail": {},
+   "laliga": 0
+  },
+  {
+   "date": "2026-12-17",
+   "checks": 41,
    "fail": {},
    "laliga": 0
   }
