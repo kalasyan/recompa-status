@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:25:33Z",
- "checked": "2026-12-19T22:25:33Z",
+ "updated": "2026-12-19T22:30:34Z",
+ "checked": "2026-12-19T22:30:34Z",
  "services": {
   "web": {
    "state": "ok",
@@ -35,7 +35,6 @@
   "active": true,
   "since": "2026-12-19T17:10:06Z",
   "isps": [
-   "Movistar",
    "DIGI",
    "Vodafone"
   ]
@@ -73,9 +72,9 @@
   },
   {
    "date": "2026-12-19",
-   "checks": 227,
+   "checks": 228,
    "fail": {},
-   "laliga": 270
+   "laliga": 275
   }
  ],
  "incidents": [
