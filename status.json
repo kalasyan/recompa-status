@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T21:17:06Z",
- "checked": "2026-12-20T21:17:06Z",
+ "updated": "2026-12-20T22:22:33Z",
+ "checked": "2026-12-20T22:22:33Z",
  "services": {
   "web": {
    "state": "ok",
@@ -38,8 +38,7 @@
    "Movistar",
    "DIGI",
    "Vodafone",
-   "Orange",
-   "MásMóvil"
+   "Orange"
   ]
  },
  "days": [
@@ -81,9 +80,9 @@
   },
   {
    "date": "2026-12-20",
-   "checks": 216,
+   "checks": 227,
    "fail": {},
-   "laliga": 325
+   "laliga": 380
   }
  ],
  "incidents": [
