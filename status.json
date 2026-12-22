@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T05:19:06Z",
- "checked": "2026-12-22T05:19:06Z",
+ "updated": "2026-12-22T09:39:06Z",
+ "checked": "2026-12-22T09:39:06Z",
  "services": {
   "web": {
    "state": "ok",
@@ -32,9 +32,11 @@
   }
  },
  "laliga": {
-  "active": false,
-  "since": "2026-12-20T23:03:06Z",
-  "isps": []
+  "active": true,
+  "since": "2026-12-22T09:39:06Z",
+  "isps": [
+   "Orange"
+  ]
  },
  "days": [
   {
@@ -89,9 +91,9 @@
   },
   {
    "date": "2026-12-22",
-   "checks": 55,
+   "checks": 100,
    "fail": {},
-   "laliga": 0
+   "laliga": 5
   }
  ],
  "incidents": [
@@ -133,6 +135,14 @@
    "end": "2026-12-20T23:03:06Z",
    "isps": [
     "DIGI"
+   ]
+  },
+  {
+   "type": "laliga",
+   "start": "2026-12-22T09:39:06Z",
+   "end": null,
+   "isps": [
+    "Orange"
    ]
   }
  ]
