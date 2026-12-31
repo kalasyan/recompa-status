@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-31T09:23:06Z",
- "checked": "2026-12-31T09:23:06Z",
+ "updated": "2026-12-31T10:49:06Z",
+ "checked": "2026-12-31T10:49:06Z",
  "services": {
   "web": {
-   "state": "ok",
-   "since": "2026-12-09T10:44:48Z"
+   "state": "down",
+   "since": "2026-12-31T10:49:06Z"
   },
   "cat": {
-   "state": "ok",
-   "since": "2026-12-09T10:44:48Z"
+   "state": "down",
+   "since": "2026-12-31T10:49:06Z"
   },
   "apk": {
-   "state": "ok",
-   "since": "2026-12-09T10:44:48Z"
+   "state": "down",
+   "since": "2026-12-31T10:49:06Z"
   },
   "upd": {
    "state": "ok",
@@ -147,8 +147,16 @@
   },
   {
    "date": "2026-12-31",
-   "checks": 97,
-   "fail": {},
+   "checks": 112,
+   "fail": {
+    "web": 2,
+    "cat": 2,
+    "apk": 2,
+    "upd": 1,
+    "rep": 1,
+    "sug": 1,
+    "gh": 1
+   },
    "laliga": 0
   }
  ],
@@ -206,6 +214,24 @@
    "service": "gh",
    "start": "2026-12-29T08:46:28Z",
    "end": "2026-12-29T09:03:06Z"
+  },
+  {
+   "type": "down",
+   "service": "web",
+   "start": "2026-12-31T10:49:06Z",
+   "end": null
+  },
+  {
+   "type": "down",
+   "service": "cat",
+   "start": "2026-12-31T10:49:06Z",
+   "end": null
+  },
+  {
+   "type": "down",
+   "service": "apk",
+   "start": "2026-12-31T10:49:06Z",
+   "end": null
   }
  ]
 }
