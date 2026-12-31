@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-31T10:49:06Z",
- "checked": "2026-12-31T10:49:06Z",
+ "updated": "2026-12-31T10:55:06Z",
+ "checked": "2026-12-31T10:55:06Z",
  "services": {
   "web": {
-   "state": "down",
-   "since": "2026-12-31T10:49:06Z"
+   "state": "ok",
+   "since": "2026-12-31T10:55:06Z"
   },
   "cat": {
-   "state": "down",
-   "since": "2026-12-31T10:49:06Z"
+   "state": "ok",
+   "since": "2026-12-31T10:55:06Z"
   },
   "apk": {
-   "state": "down",
-   "since": "2026-12-31T10:49:06Z"
+   "state": "ok",
+   "since": "2026-12-31T10:55:06Z"
   },
   "upd": {
    "state": "ok",
@@ -147,7 +147,7 @@
   },
   {
    "date": "2026-12-31",
-   "checks": 112,
+   "checks": 113,
    "fail": {
     "web": 2,
     "cat": 2,
@@ -219,19 +219,19 @@
    "type": "down",
    "service": "web",
    "start": "2026-12-31T10:49:06Z",
-   "end": null
+   "end": "2026-12-31T10:55:06Z"
   },
   {
    "type": "down",
    "service": "cat",
    "start": "2026-12-31T10:49:06Z",
-   "end": null
+   "end": "2026-12-31T10:55:06Z"
   },
   {
    "type": "down",
    "service": "apk",
    "start": "2026-12-31T10:49:06Z",
-   "end": null
+   "end": "2026-12-31T10:55:06Z"
   }
  ]
 }
