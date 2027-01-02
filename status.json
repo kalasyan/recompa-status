@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T12:57:16Z",
- "checked": "2027-01-02T12:57:16Z",
+ "updated": "2027-01-02T13:03:06Z",
+ "checked": "2027-01-02T13:03:06Z",
  "services": {
   "web": {
    "state": "ok",
@@ -35,7 +35,8 @@
   "active": true,
   "since": "2027-01-02T12:57:16Z",
   "isps": [
-   "DIGI"
+   "DIGI",
+   "Vodafone"
   ]
  },
  "days": [
@@ -169,9 +170,9 @@
   },
   {
    "date": "2027-01-02",
-   "checks": 137,
+   "checks": 138,
    "fail": {},
-   "laliga": 5
+   "laliga": 10
   }
  ],
  "incidents": [
@@ -288,7 +289,8 @@
    "start": "2027-01-02T12:57:16Z",
    "end": null,
    "isps": [
-    "DIGI"
+    "DIGI",
+    "Vodafone"
    ]
   }
  ]
